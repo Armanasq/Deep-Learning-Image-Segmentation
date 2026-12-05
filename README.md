@@ -34,3 +34,23 @@ The annotation JSON provides image IDs, category IDs, bounding boxes and polygon
 When producing training data, specify whether masks represent instances or semantic classes, including the treatment of overlap, crowd regions and background. Keep source image IDs through the split; multiple crops or annotations of one image should not straddle independent train and validation sets.
 
 The repository illustrates data preparation and visualization. It is not a validated segmentation model release or a benchmark submission. COCO images and annotation data are governed by their own terms. No standalone licence is currently supplied for this repository.
+
+## Author and maintainer
+
+**Arman Asgharpoor Golroudbari**
+
+[ORCID](https://orcid.org/0000-0001-6271-4533) · [Google Scholar](https://scholar.google.com/citations?user=IlAgF9UAAAAJ) · [Academic website](https://armanasq.github.io/) · [GitHub](https://github.com/Armanasq) · [Academic email](mailto:A.Asgharpoor@ut.ac.ir)
+
+## Citation
+
+Cite the tutorial when reusing its material or implementation. Cite the original COCO dataset and relevant tools separately. Machine-readable citation metadata: [CITATION.cff](CITATION.cff).
+
+```bibtex
+@misc{asgharpoor2026cocotutorials,
+  author = {Asgharpoor Golroudbari, Arman},
+  title = {{COCO Image Segmentation Tutorials}},
+  year = {2026},
+  url = {https://github.com/Armanasq/Deep-Learning-Image-Segmentation},
+  note = {Educational notebooks; specify the revision used}
+}
+```
